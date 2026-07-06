@@ -1,0 +1,2 @@
+"""Education simulation package."""
+

@@ -1,0 +1,24 @@
+experiment_id: linear_equation_mvp
+random_seed: 42
+model_backend: dummy
+output_dir: logs
+teaching_method: worked_example
+lesson_rounds: 1
+pre_test_problem_ids:
+  - eq_4x_plus_2
+  - eq_5x_minus_7
+post_test_problem_ids:
+  - eq_x_over_3_plus_4
+  - word_apples
+lesson_problem_ids:
+  - eq_4x_plus_2
+  - eq_x_over_3_plus_4
+state_update:
+  correct_delta: 0.08
+  incorrect_delta: -0.04
+  lesson_delta: 0.14
+  confidence_correct_delta: 0.08
+  confidence_incorrect_delta: -0.07
+  min_value: 0.0
+  max_value: 1.0
+

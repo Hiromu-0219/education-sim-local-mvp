@@ -1,0 +1,55 @@
+problems:
+  - problem_id: eq_4x_plus_2
+    prompt: "Solve: 4x + 2 = 18"
+    equation: "4*x + 2 = 18"
+    correct_answer: 4
+    target_skills:
+      - inverse_operations
+    error_examples:
+      sign_error:
+        - -4
+      inverse_operation_error:
+        - 5
+      arithmetic_error:
+        - 3
+  - problem_id: eq_5x_minus_7
+    prompt: "Solve: 5x - 7 = 18"
+    equation: "5*x - 7 = 18"
+    correct_answer: 5
+    target_skills:
+      - inverse_operations
+    error_examples:
+      sign_error:
+        - -5
+      inverse_operation_error:
+        - 2.2
+      arithmetic_error:
+        - 4
+  - problem_id: eq_x_over_3_plus_4
+    prompt: "Solve: x / 3 + 4 = 10"
+    equation: "x/3 + 4 = 10"
+    correct_answer: 18
+    target_skills:
+      - inverse_operations
+      - fraction_equations
+    error_examples:
+      fraction_error:
+        - 2
+        - 14
+      inverse_operation_error:
+        - 42
+  - problem_id: word_apples
+    prompt: "A bag has some apples. After adding 4 apples, the total is 10. If the starting number was divided equally among 3 boxes, how many apples were in total before adding 4? Solve x / 3 + 4 = 10."
+    equation: "x/3 + 4 = 10"
+    correct_answer: 18
+    target_skills:
+      - fraction_equations
+      - word_problem_modeling
+    error_examples:
+      modeling_error:
+        - 6
+        - 10
+      fraction_error:
+        - 2
+        - 14
+

@@ -1,0 +1,41 @@
+students:
+  - student_id: sato
+    display_name: Sato
+    knowledge_state:
+      inverse_operations: 0.35
+      fraction_equations: 0.20
+      word_problem_modeling: 0.25
+    error_tendency:
+      sign_error: 0.25
+      inverse_operation_error: 0.35
+      fraction_error: 0.20
+      modeling_error: 0.20
+    confidence: 0.35
+    hint_responsiveness: 0.75
+  - student_id: tanaka
+    display_name: Tanaka
+    knowledge_state:
+      inverse_operations: 0.60
+      fraction_equations: 0.40
+      word_problem_modeling: 0.35
+    error_tendency:
+      sign_error: 0.18
+      inverse_operation_error: 0.20
+      fraction_error: 0.25
+      modeling_error: 0.30
+    confidence: 0.55
+    hint_responsiveness: 0.60
+  - student_id: suzuki
+    display_name: Suzuki
+    knowledge_state:
+      inverse_operations: 0.75
+      fraction_equations: 0.55
+      word_problem_modeling: 0.50
+    error_tendency:
+      sign_error: 0.10
+      inverse_operation_error: 0.12
+      fraction_error: 0.22
+      modeling_error: 0.20
+    confidence: 0.65
+    hint_responsiveness: 0.45
+
